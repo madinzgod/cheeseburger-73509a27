@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Toast a soft plain bun; sear a 45g thin beef patty 60s/side with "
-    "salt, melt 1 American cheese slice, top with 2 pickles, diced "
-    "onion, ketchup, mustard."
+    "Steam-toast a soft bun; smash 45g beef thin on a hot griddle, "
+    "salt, flip at 60s, melt American cheese, add 2 pickles, diced "
+    "onion, ketchup and mustard."
 )
 
 
