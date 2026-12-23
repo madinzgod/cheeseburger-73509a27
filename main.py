@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Steam-toast a soft bun; smash 45g beef thin on a hot griddle, "
-    "salt, flip at 60s, melt American cheese, add 2 pickles, diced "
-    "onion, ketchup and mustard."
+    "Griddle-toast a pillowy bun; smash 45g beef lace-edged, salt, "
+    "flip, drape American cheese to melt, crown with 2 pickles, diced "
+    "onion, ketchup, mustard."
 )
 
 
